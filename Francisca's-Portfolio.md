@@ -27,3 +27,4 @@ You can use integrated plug-ins to incorporate tables more easily.
 ![image] (image link in parentheses here)
 Commit image = you approve that this image becomes a part of your --- inside GitHub.
 
+Note: Clicking on the No. 2 link won't go anywhere, because there isn't a second page titled "My subtitle."
