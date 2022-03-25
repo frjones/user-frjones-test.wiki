@@ -9,7 +9,7 @@
 text text
 text text
 
-## My Topic Sub-title
+## My Topic Subtitle
 Here is my documentation.
 
 
