@@ -10,6 +10,7 @@ Here is my documentation.
 | col1text | col 2 text | col3 text |
 
 ![Always enter this alt text, what appears when you hover over an image](https://github.com/frjones/user-frjones-test/blob/main/Wire%20flower.JPG)
+For questions, contact 
 
 You can use integrated plug-ins to incorporate tables more easily.
 
