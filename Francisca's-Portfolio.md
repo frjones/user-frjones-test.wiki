@@ -8,3 +8,9 @@ Here is my documentation.
 | col1 | col2 | col3 |
 -- | -- | --
 | col1text | col 2 text | col3 text |
+
+You can use integrated plug-ins to incorporate tables more easily.
+
+![image] (image link in parentheses here)
+Commit image = you approve that this image becomes a part of your --- inside GitHub.
+
