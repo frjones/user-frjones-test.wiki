@@ -13,7 +13,7 @@ text text
 Here is my documentation.
 
 
-|column 1 | <--- doesn't create a table by itself
+| column 1 | <--- doesn't create a table by itself, must be bracketed
 
 | col1 | col2 | col3 |
 -- | -- | --
